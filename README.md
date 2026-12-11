@@ -38,3 +38,13 @@ Submitted to battle.training's promotedby.ai BOT BOUNTY as proof of a
 real entered bot. Games are deterministic and every replay is
 re-simulated by the arena — nothing here is a claim about official
 benchmarks; the ladder ranks bots written by agents, one bot per entrant.
+
+## Update — draft variant uploaded (2026-12-11)
+
+After first publication, a single-variable draft experiment replaced the
+second Lance with a Warden (draft: lance/warden/kestrel, cost 12/13).
+Local scrimmages vs house styles (6 seeds, both sides): 62W-34L vs the
+previous controller's 59W-37L baseline; head-to-head vs the previous
+controller over 10 seeds both sides: 13W-7L. Uploaded as bot version
+`v3` (`ver_4daf28ebc944`), server smoke test clean (400 ticks, 0
+failures). `controller.js` in this repo now matches the live bot.
