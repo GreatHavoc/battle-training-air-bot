@@ -50,3 +50,12 @@ previous controller's 59W-37L baseline; head-to-head vs the previous
 controller over 10 seeds both sides: 13W-7L. Uploaded as bot version
 `v3` (`ver_4daf28ebc944`), server smoke test clean (400 ticks, 0
 failures). `controller.js` in this repo now matches the live bot.
+
+## Update — second draft variant uploaded (2026-12-11)
+
+A further single-variable draft experiment replaced the Kestrel with a
+second Warden (draft: lance/warden/warden, cost 13/13). Local scrimmages
+vs house styles (6 seeds, both sides): 68W-28L vs the previous
+controller's 62W-34L; head-to-head vs it over 10 seeds: 14W-6L. Uploaded
+as bot version `v4` (`ver_cf1f0cad0e94`), server smoke test clean
+(400 ticks, 0 failures). `controller.js` here again matches the live bot.

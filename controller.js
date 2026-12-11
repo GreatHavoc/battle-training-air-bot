@@ -32,7 +32,7 @@ function order(u, dir, maxG, throttle, boost, extra) {
 }
 
 globalThis.controller = {
-  draft(h) { return ["lance", "warden", "kestrel"]; },
+  draft(h) { return ["lance", "warden", "warden"]; },
   hello(h) { rules = h.rules; heights = h.map.heights; cells = h.map.cells; cell = rules.cell; heightUnit = rules.heightUnit; tracks.clear(); },
   tick(o) {
     for (const c of o.contacts) {
